@@ -1,0 +1,4 @@
+GLOBAL alias is formed to use in any repository and directory.
+command to create global - 1st => open gitbash
+                           2nd => git + config + alias+ . + (shortcutkey) + (cmd for which key made)
+while ALIAS is used for specific repository and directory.
